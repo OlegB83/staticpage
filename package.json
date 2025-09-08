@@ -1,0 +1,21 @@
+{
+  "name": "massive-static-site",
+  "version": "1.0.0",
+  "description": "A massive static page served by Node.js",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "static",
+    "nodejs",
+    "server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "path": "^0.12.7"
+  }
+}

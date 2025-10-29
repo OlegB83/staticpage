@@ -122,7 +122,7 @@ body {
 }
 
 .cta-button {
-    background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+    background: linear-gradient(45deg, #f39c12, #e74c3c);
     color: white;
     border: none;
     padding: 15px 30px;
@@ -359,7 +359,7 @@ body {
 }
 
 .read-more-btn {
-    background: linear-gradient(45deg, #667eea, #764ba2);
+    background: linear-gradient(45deg, #16a085, #27ae60);
     color: white;
     border: none;
     padding: 10px 20px;
